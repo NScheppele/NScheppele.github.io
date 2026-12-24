@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unison Music Apps</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --ink: #2a2320;
+      --muted: #6e6259;
+      --accent: #b5533c;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+    header { margin-bottom: 40px; }
+    h1 { font-size: 2rem; letter-spacing: -0.02em; }
+    .tagline { color: var(--muted); margin-top: 8px; font-size: 1.05rem; }
+    .app {
+      background: var(--card);
+      border: 1px solid #e8e0d6;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .app h2 { font-size: 1.15rem; margin-bottom: 6px; }
+    .app p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid #e8e0d6;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Unison Music Apps</h1>
+      <p class="tagline">We build tools that help musicians practice better.</p>
+    </header>
+
+    <section class="app">
+      <h2>Unison</h2>
+      <p>A music-teaching app that shows you notes, listens through your
+      microphone, and judges whether you played the right pitch — like a
+      patient teacher that never gets tired.</p>
+    </section>
+
+    <section class="app">
+      <h2>Partiva</h2>
+      <p>Import a song, split it into stems, and practice your part against
+      the real mix. Remix and export when you're ready.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Unison Music Apps ·
+        <a href="https://github.com/NScheppele">GitHub</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
