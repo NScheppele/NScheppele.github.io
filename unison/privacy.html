@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Unison privacy policy: on-device microphone pitch detection, local MIDI input, Sentry diagnostics, and one-time in-app purchase data."
+    />
+    <title>Privacy policy — Unison</title>
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./"><img src="assets/icon.svg" alt="" />Unison</a>
+        <nav class="nav" aria-label="Site">
+          <a href="./">Overview</a>
+          <a href="privacy.html" aria-current="page">Privacy</a>
+          <a href="support.html">Support</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <p class="eyebrow">Privacy policy</p>
+      <h1>Privacy policy</h1>
+      <p class="lede">
+        Effective date: 25 December 2026. This policy covers the Unison app on iOS and Android and
+        this static documentation site. It is written for the current app scope and will be updated
+        if the data behavior changes.
+      </p>
+
+      <section class="section" aria-labelledby="summary">
+        <h2 id="summary">Summary</h2>
+        <ul class="checks">
+          <li>Pitch detection runs on your device. Microphone audio is analyzed in real time to judge the note you played and is not uploaded to a Unison server.</li>
+          <li>Unison has no account system, no advertising SDK, and no cross-app tracking.</li>
+          <li>Network access is used for defined purposes: store purchase verification, app-update checks, and crash/feedback diagnostics.</li>
+          <li>Unison Complete, when purchased, is a one-time in-app purchase. Payment is processed by the app store; Unison does not receive your payment card number.</li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="microphone">
+        <h2 id="microphone">Microphone audio and pitch judgment</h2>
+        <p>
+          Unison's core feature is listening while you play or sing. When you start a drill, the app
+          captures microphone audio and computes pitch, timing, and correctness judgments on the
+          device itself. The microphone stream is used for that real-time analysis; Unison does not
+          send microphone audio to a server operated for Unison and does not build a server-side
+          recording of your practice.
+        </p>
+        <p>
+          Drill results — such as which levels you completed, scores, and progress — are stored
+          locally so the app can show your history and unlock the next material. Uninstalling the
+          app removes this app-private data subject to normal operating-system behavior.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="midi">
+        <h2 id="midi">MIDI input</h2>
+        <p>
+          If you connect a MIDI instrument, Unison reads note events from it locally as an
+          alternative to microphone input. MIDI data is processed on the device and is not uploaded.
+          On platforms that ask, the permission prompt covers connecting to MIDI-capable hardware;
+          Unison does not use that access for anything else.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="app-updates">
+        <h2 id="app-updates">App update checks</h2>
+        <p>
+          Unison uses Expo Update for compatible JavaScript and asset updates. The app may contact
+          Expo's update service automatically, including around app launch, to check whether an
+          update is available and to download it. These requests can include app/runtime version,
+          platform, update channel, timestamps, and standard network metadata such as IP address.
+          They are not intended to include your drill results, audio, or practice settings.
+          Store binaries themselves may also be updated through the app store according to your
+          device and store settings.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="diagnostics">
+        <h2 id="diagnostics">Crash reports, performance diagnostics, and feedback</h2>
+        <p>
+          Release builds may use Sentry to capture crash reports, error diagnostics, performance
+          traces, and feedback that you choose to submit. Depending on the event, these diagnostics
+          can include app version, device model, operating-system version, locale or timezone
+          characteristics, memory/state measurements, error stack traces, timestamps, and actions
+          leading up to the error. Sentry may also process network metadata such as an IP address
+          as part of operating its service.
+        </p>
+        <p>
+          Unison does not intentionally include microphone audio or your practice content in
+          diagnostic events. If you submit feedback, the message and any contact details or files
+          you choose to type or include are sent to the diagnostics service so the issue can be
+          investigated. Do not include passwords, secrets, or recordings you do not have permission
+          to share.
+        </p>
+        <p>
+          Sentry acts as a diagnostics processor/service provider. Its own privacy documentation
+          describes its handling and retention controls. Diagnostic collection is not used for
+          advertising, cross-app tracking, or sale of personal information.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="purchases">
+        <h2 id="purchases">One-time in-app purchase data</h2>
+        <p>
+          Unison Complete is a one-time in-app purchase, not a subscription. The app store processes
+          the transaction and payment method. Unison does not receive or store your payment card
+          number, bank details, or billing address.
+        </p>
+        <p>
+          To unlock and restore the purchase, the app uses store-provided purchase or entitlement
+          evidence such as a purchase token, product identifier, purchase state, and store
+          account-scoped transaction metadata. Ownership state may be cached locally so the unlock
+          remains available with fewer network checks. Restoration depends on the store account
+          used to buy the product. The app store's own privacy policy governs information it
+          collects in processing the purchase.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="permissions">
+        <h2 id="permissions">Permissions and device access</h2>
+        <ul class="checks">
+          <li><strong>Microphone:</strong> the core listening feature — captured while a drill is running to judge pitch and timing. Unison asks before listening.</li>
+          <li><strong>MIDI / connected instruments:</strong> used to read note input from a MIDI device when you connect one.</li>
+          <li><strong>Network access:</strong> used for purchase verification, app-update checks, and diagnostics.</li>
+        </ul>
+        <p>
+          Unison does not request access to contacts, precise location, or the advertising
+          identifier.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="sharing">
+        <h2 id="sharing">Sharing, sale, ads, and analytics</h2>
+        <p>
+          Unison does not sell personal information, does not share it for cross-context
+          behavioral advertising, and does not include an advertising SDK. Service providers are
+          limited to the infrastructure needed for the behavior described above: GitHub for public
+          site hosting, Expo for compatible app-update delivery, Sentry for diagnostics and
+          feedback, and the app store for purchase processing.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="children">
+        <h2 id="children">Children</h2>
+        <p>
+          Unison is a general-audience music education app and does not knowingly require children
+          to create accounts or submit personal information. A parent or guardian should supervise
+          purchases, microphone use, and any feedback a child chooses to submit.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="retention">
+        <h2 id="retention">Retention and deletion</h2>
+        <p>
+          Local progress and settings remain until you clear app data or uninstall the app.
+          Diagnostic and feedback retention is managed in the Sentry project and is limited to what
+          is needed to investigate reliability issues. Purchase records may need to remain
+          available through the store so a one-time purchase can be restored.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="site">
+        <h2 id="site">This website</h2>
+        <p>
+          This is a static GitHub Pages site. It does not use cookies, analytics, advertising,
+          forms, or JavaScript trackers. GitHub may process standard hosting logs when you visit.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="contact">
+        <h2 id="contact">Contact and changes</h2>
+        <p>
+          Support and privacy questions can be sent to
+          <a href="mailto:nickscheppele@gmail.com">nickscheppele@gmail.com</a>.
+          Material changes to this policy will be reflected on this page with a new effective
+          date before or when the changed app behavior ships.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>© 2026 Sharp Key Software. Unison documentation site.</span>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
